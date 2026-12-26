@@ -1,0 +1,10 @@
+/private/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pcap
+*.pcapng
+*.har
+*.log
