@@ -4,8 +4,6 @@ This portfolio develops practical security engineering skills through local labs
 
 The work includes STRIDE threat models, secure development and CI checks, simulated incident investigations, AI policy verification, and defensive open-source contributions.
 
-See the [environment setup](docs/setup.md) and [lab baseline](docs/lab-baseline.md) for tools, deployment status, and assessment scope.
-
 | Directory | Work |
 |---|---|
 | [01-web-application-security](01-web-application-security/README.md) | Web control review and training notes |
@@ -19,5 +17,3 @@ See the [environment setup](docs/setup.md) and [lab baseline](docs/lab-baseline.
 | [09-training](09-training/README.md) | PortSwigger, TryHackMe, Hack The Box, and CTF baseline |
 
 Keep code changes in the original projects. Here, record scope, revision, expected behavior, observed evidence, remediation, verification, and remaining risk. Link directly to the relevant code, test, commit, or CI run. Label training, design hypotheses, observed results, and verified fixes accurately.
-
-Templates for [control assessment](docs/templates/assessment.md), [STRIDE](docs/templates/stride.md), and [risk registers](docs/templates/risk-register.md) are ready to copy.
