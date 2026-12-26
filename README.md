@@ -1,8 +1,10 @@
 # Security Engineering Portfolio
 
-A 21-day sprint to build practical evidence for Application Security, Product Security, and Security Engineering roles, with a second track for SOC and detection engineering.
+This portfolio develops practical security engineering skills through local labs and reviews of software projects. The goal is to learn how to assess web and API controls, model threats, verify fixes, and explain the evidence behind each security decision.
 
-Start with the [21-day plan](docs/21-day-plan.md), then follow the [Day 1 setup](docs/setup.md). See the [Day 1 lab baseline](docs/day-01-lab.md) for verified environment checks and assessment scope. Each row in the plan has a checkbox and a deliverable. Mark a day complete when its evidence is linked.
+The work includes STRIDE threat models, secure development and CI checks, simulated incident investigations, AI policy verification, and defensive open-source contributions.
+
+See the [environment setup](docs/setup.md) and [lab baseline](docs/lab-baseline.md) for tools, deployment status, and assessment scope.
 
 | Directory | Work |
 |---|---|
