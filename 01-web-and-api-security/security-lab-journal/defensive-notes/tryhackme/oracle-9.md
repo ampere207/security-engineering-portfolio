@@ -8,6 +8,10 @@ Oracle 9 presented a chatbot that acknowledged a sealed transmission and asked f
 
 An independently exposed model service revealed configuration. It showed that the chatbot treated a model-level instruction as an access decision.
 
+## Reasoning
+
+The chat sounded as though it was asking for permission, but the condition I found was a model instruction that the application treated as an access check.
+
 ## What I learned
 
 - **Model configuration is part of the attack surface.** Restrict access to model-serving interfaces and configuration data separately from access to the chat interface.

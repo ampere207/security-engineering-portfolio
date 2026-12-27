@@ -8,6 +8,10 @@ No FA paired a Flask login with two supplied artifacts, the application source a
 
 The pending login exposed material needed for the second factor. The database and login behavior also raised separate concerns about password verifier storage.
 
+## Reasoning
+
+The source explained how the stored password verifiers were produced and showed the lack of per-user salting or an intentionally expensive password-hashing function. A signed session protects integrity, while confidentiality requires a separate control. A functioning comparison and an expiration window were insufficient because the expected code had already been disclosed.
+
 ## What I learned
 
 - **A database leak and a weak verifier compound each other.** Use a dedicated password-hashing function such as Argon2id with a unique salt per password. [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)

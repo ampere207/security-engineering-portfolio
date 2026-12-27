@@ -8,6 +8,10 @@ Corridor opened on a picture of a hallway with clickable doors. Each door led to
 
 I compared door references to understand whether they were derived from visible values. The server returned an unlisted resource without an independent access check.
 
+## Reasoning
+
+The important distinction was that I could recognize the inputs because the candidate set was small and predictable.
+
 ## What I learned
 
 Corridor illustrates an **insecure direct object reference (IDOR)**. The URL referred to a door resource, and the server returned the resource without enforcing whether the requester should be able to access it. The landing page controlled which doors users could see. The server needed its own access check for each door request.
