@@ -7,7 +7,7 @@ A practical portfolio for assessing software security, modeling threats, and ver
 | Module | Scope | Status |
 |---|---|---|
 | [01-web-and-api-security](01-web-and-api-security/README.md) | Web and API controls, challenge notes, and defensive verification | In Progress |
-| [02-threat-modeling](02-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | Planned |
+| [02-threat-modeling](02-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | In Progress |
 | [03-secure-development](03-secure-development/README.md) | Aegis and UploadGuard defensive fixes and tests | Planned |
 | [04-devsecops](04-devsecops/README.md) | UploadGuard CI, dependency inventory, and release controls | Planned |
 | [05-security-operations](05-security-operations/README.md) | Synthetic telemetry, detections, and incident response | Planned |
@@ -18,7 +18,7 @@ A practical portfolio for assessing software security, modeling threats, and ver
 
 | Project | Planned focus |
 |---|---|
-| [BillFlow](https://github.com/ampere207/billflow) | Subscription billing with simulated payments. Financial data integrity, authorization, accountability and business logic. |
+| [BillFlow](02-threat-modeling/billflow/README.md) | Subscription billing with simulated payments. Financial data integrity, authorization, accountability and business logic. |
 | [HireMind AI](https://github.com/ampere207/HireMind-AI) | Recruitment and AI processing boundaries, candidate data privacy and access control. |
 | [Atlas Flow](https://github.com/ampere207/atlas-flow) | Distributed workflow orchestration, service identity, message integrity, worker authorization, isolation and availability. |
 | [ChangeFlow](https://github.com/ampere207/ChangeFlow) | Change approvals, RBAC, separation of duties, accountability and governance. |

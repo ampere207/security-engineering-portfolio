@@ -22,6 +22,12 @@ Cite architecture sources and distinguish hypotheses, existing controls and obse
 
 Templates are available for [threat-model.md](../templates/threat-model.md), [risk-register.csv](../templates/risk-register.csv).
 
+## Case studies
+
+| Application | Review artifacts |
+|---|---|
+| [BillFlow](billflow/README.md) | [Threat model](billflow/threat-model.md), [executive summary](billflow/executive-summary.md), [risk register](billflow/risk-register.csv), [architecture](billflow/diagrams/architecture.svg) |
+
 ## Progress
 
-**Planned.**
+**In Progress.** BillFlow is a draft pending author review. HireMind AI, Atlas Flow and ChangeFlow remain planned.
