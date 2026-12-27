@@ -1,0 +1,26 @@
+name: Documentation
+description: Propose an update to portfolio documentation.
+body:
+  - type: markdown
+    attributes:
+      value: Keep credentials, personal information, and confidential security details out of public issues.
+  - type: input
+    id: module
+    attributes:
+      label: Module
+    validations:
+      required: true
+  - type: textarea
+    id: documentation-gap
+    attributes:
+      label: Documentation gap
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-change
+    attributes:
+      label: Proposed change
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria

@@ -9,3 +9,22 @@ __pycache__/
 *.pcapng
 *.har
 *.log
+
+# Local credentials and raw evidence
+/credentials/
+/raw-evidence/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local tooling and generated state
+.pytest_cache/
+node_modules/
+.idea/
+.vscode/
+.terraform/
+*.tfstate
+*.tfstate.*
+.DS_Store
+Thumbs.db

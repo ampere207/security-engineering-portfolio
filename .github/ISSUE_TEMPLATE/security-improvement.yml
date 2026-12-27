@@ -1,0 +1,42 @@
+name: Security improvement
+description: Propose a defensive engineering change.
+body:
+  - type: markdown
+    attributes:
+      value: Keep credentials, personal information, and confidential security details out of public issues.
+  - type: input
+    id: project-or-component
+    attributes:
+      label: Project or component
+    validations:
+      required: true
+  - type: textarea
+    id: security-requirement
+    attributes:
+      label: Security requirement
+    validations:
+      required: true
+  - type: textarea
+    id: business-justification
+    attributes:
+      label: Business justification
+  - type: textarea
+    id: priority
+    attributes:
+      label: Priority
+  - type: textarea
+    id: proposed-defensive-improvement
+    attributes:
+      label: Proposed defensive improvement
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+  - type: textarea
+    id: verification-requirements
+    attributes:
+      label: Verification requirements
+  - type: textarea
+    id: evidence-references
+    attributes:
+      label: Evidence references
