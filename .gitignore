@@ -28,3 +28,7 @@ node_modules/
 *.tfstate.*
 .DS_Store
 Thumbs.db
+
+# Original lab walkthroughs
+/01-web-and-api-security/security-lab-journal/cylab/
+/01-web-and-api-security/security-lab-journal/tryhackme/

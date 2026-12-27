@@ -6,8 +6,7 @@ A practical portfolio for assessing software security, modeling threats, and ver
 
 | Module | Scope | Status |
 |---|---|---|
-| [01-web-application-security](01-web-application-security/README.md) | Web control review and remediation | Planned |
-| [02-api-security](02-api-security/README.md) | API inventory, authorization matrix, and verification | Planned |
+| [01-web-and-api-security](01-web-and-api-security/README.md) | Web and API controls, challenge notes, and defensive verification | In Progress |
 | [03-threat-modeling](03-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | Planned |
 | [04-secure-development](04-secure-development/README.md) | Aegis and UploadGuard defensive fixes and tests | Planned |
 | [05-devsecops](05-devsecops/README.md) | UploadGuard CI, dependency inventory, and release controls | Planned |
@@ -38,4 +37,4 @@ Use synthetic data when possible. Keep raw captures, credentials and working not
 
 ## Additional training
 
-TryHackMe, PortSwigger and CyLab challenge notes are in the [Security Lab Journal](https://github.com/ampere207/security-lab-journal).
+TryHackMe, PortSwigger and CyLab challenge notes are in the [Security Lab Journal](01-web-and-api-security/security-lab-journal/README.md).
