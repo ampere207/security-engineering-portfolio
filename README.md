@@ -8,11 +8,10 @@ A practical portfolio for assessing software security, modeling threats, and ver
 |---|---|---|
 | [01-web-and-api-security](01-web-and-api-security/README.md) | Web and API controls, challenge notes, and defensive verification | In Progress |
 | [02-threat-modeling](02-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | In Progress |
-| [03-secure-development](03-secure-development/README.md) | Aegis and UploadGuard defensive fixes and tests | Planned |
-| [04-devsecops](04-devsecops/README.md) | UploadGuard CI, dependency inventory, and release controls | Planned |
-| [05-security-operations](05-security-operations/README.md) | Synthetic telemetry, detections, and incident response | Planned |
-| [06-ai-security](06-ai-security/README.md) | AgentBound authorization and approval checks | Planned |
-| [07-open-source](07-open-source/README.md) | Upstream contribution record | Planned |
+| [03-devsecops](03-devsecops/README.md) | UploadGuard CI, dependency inventory, and release controls | Planned |
+| [04-security-operations](04-security-operations/README.md) | Synthetic telemetry, detections, and incident response | Planned |
+| [05-ai-security](05-ai-security/README.md) | AgentBound authorization and approval checks | Planned |
+| [06-open-source](06-open-source/README.md) | Upstream contribution record | Planned |
 
 ## Architecture review projects
 
