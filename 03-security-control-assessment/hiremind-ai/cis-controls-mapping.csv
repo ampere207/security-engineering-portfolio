@@ -1,0 +1,9 @@
+Safeguard ID,Framework version,Scope,Related control IDs,Verification status,Evidence or next check
+3.3,8.1,Configure data access permissions,"HM-ASVS-14, HM-ASVS-15, HM-ASVS-16",NOT VERIFIED,"Approve recruiter, API, worker and database scope."
+3.4,8.1,Enforce data retention,HM-ASVS-23,NOT VERIFIED,"Approve timelines for profiles, index mappings, runs and copies."
+3.7,8.1,Maintain a classification scheme,"HM-ASVS-22, HM-ASVS-23",NOT VERIFIED,Approve the candidate and derived-data inventory.
+3.10,8.1,Encrypt sensitive data in transit,HM-ASVS-20,NOT VERIFIED,Review effective transport settings.
+6.8,8.1,Define and maintain RBAC,"HM-ASVS-13, HM-ASVS-14, HM-ASVS-15, HM-ASVS-16",NOT VERIFIED,Approve roles and access review responsibilities.
+8.2,8.1,Collect audit logs,HM-ASVS-24,NOT VERIFIED,Verify event coverage and destination policy.
+16.4,8.1,Inventory third-party software components,,NOT VERIFIED,Requirements file and frontend lockfile provide inputs. Approved inventory and maintenance practice pending. https://github.com/ampere207/HireMind-AI/blob/38fa36a465d8513e9e156878a59f7f79fc16baeb/apps/api/requirements.txt https://github.com/ampere207/HireMind-AI/blob/38fa36a465d8513e9e156878a59f7f79fc16baeb/apps/web/package-lock.json
+16.7,8.1,Use standard hardening templates,"HM-ASVS-20, HM-ASVS-21",NOT VERIFIED,Review development baseline against approved deployment settings.
