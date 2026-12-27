@@ -6,29 +6,29 @@ This journal documents web and API security training within the Security Enginee
 
 | Platform | Entry |
 |---|---|
-| CyLab | [Cookie Monster Secret Recipe](defensive-notes/cylab/cookie-monster-secret-recipe.md) |
-| CyLab | [Crack the Gate 1](defensive-notes/cylab/crack-the-gate-1.md) |
-| CyLab | [Crack the Gate 2](defensive-notes/cylab/crack-the-gate-2.md) |
-| CyLab | [Credential Stuffing](defensive-notes/cylab/credential-stuffing.md) |
-| CyLab | [Hashgate](defensive-notes/cylab/hashgate.md) |
-| CyLab | [head-dump](defensive-notes/cylab/head-dump.md) |
-| CyLab | [Inspect HTML](defensive-notes/cylab/inspect-html.md) |
-| CyLab | [IntroToBurp](defensive-notes/cylab/intro-to-burp.md) |
-| CyLab | [Local Authority](defensive-notes/cylab/local-authority.md) |
-| CyLab | [No FA](defensive-notes/cylab/no-fa.md) |
-| CyLab | [North-South](defensive-notes/cylab/north-south.md) |
-| CyLab | [Old Sessions](defensive-notes/cylab/old-sessions.md) |
-| CyLab | [Secret Box](defensive-notes/cylab/secret-box.md) |
-| CyLab | [SQL Map 1](defensive-notes/cylab/sql-map-1.md) |
-| CyLab | [SSTI1](defensive-notes/cylab/ssti1.md) |
-| CyLab | [SSTI2](defensive-notes/cylab/ssti2.md) |
-| CyLab | [Unminify](defensive-notes/cylab/unminify.md) |
-| CyLab | [WebDecode](defensive-notes/cylab/webdecode.md) |
-| TryHackMe | [Corridor](defensive-notes/tryhackme/corridor.md) |
-| TryHackMe | [CyberHeroes](defensive-notes/tryhackme/cyberheroes.md) |
-| TryHackMe | [Dev Diaries](defensive-notes/tryhackme/dev-diaries.md) |
-| TryHackMe | [Fool’s Mate](defensive-notes/tryhackme/fools-mate.md) |
-| TryHackMe | [Oracle 9](defensive-notes/tryhackme/oracle-9.md) |
+| CyLab | [Cookie Monster Secret Recipe](cylab/cookie-monster-secret-recipe.md) |
+| CyLab | [Crack the Gate 1](cylab/crack-the-gate-1.md) |
+| CyLab | [Crack the Gate 2](cylab/crack-the-gate-2.md) |
+| CyLab | [Credential Stuffing](cylab/credential-stuffing.md) |
+| CyLab | [Hashgate](cylab/hashgate.md) |
+| CyLab | [head-dump](cylab/head-dump.md) |
+| CyLab | [Inspect HTML](cylab/inspect-html.md) |
+| CyLab | [IntroToBurp](cylab/intro-to-burp.md) |
+| CyLab | [Local Authority](cylab/local-authority.md) |
+| CyLab | [No FA](cylab/no-fa.md) |
+| CyLab | [North-South](cylab/north-south.md) |
+| CyLab | [Old Sessions](cylab/old-sessions.md) |
+| CyLab | [Secret Box](cylab/secret-box.md) |
+| CyLab | [SQL Map 1](cylab/sql-map-1.md) |
+| CyLab | [SSTI1](cylab/ssti1.md) |
+| CyLab | [SSTI2](cylab/ssti2.md) |
+| CyLab | [Unminify](cylab/unminify.md) |
+| CyLab | [WebDecode](cylab/webdecode.md) |
+| TryHackMe | [Corridor](tryhackme/corridor.md) |
+| TryHackMe | [CyberHeroes](tryhackme/cyberheroes.md) |
+| TryHackMe | [Dev Diaries](tryhackme/dev-diaries.md) |
+| TryHackMe | [Fool’s Mate](tryhackme/fools-mate.md) |
+| TryHackMe | [Oracle 9](tryhackme/oracle-9.md) |
 
 ## API security
 
