@@ -1,0 +1,20 @@
+# Atlas Flow Zero Trust design review
+
+[NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) describes resource-focused access decisions without implicit trust based on network location. This draft applies that principle to Atlas Flow’s documented service responsibilities. It records proposed controls and provides no compliance or deployment assessment.
+
+Network isolation limits reachability. Container isolation limits interactions between processes and the host. User authorization governs application actions, and service authorization governs workload operations on channels, records and leases. Each needs its own enforcement and evidence.
+
+| Principle | Component and documented context | Expected property | Verification status and pending decision |
+|---|---|---|---|
+| Explicit identity assurance | Gateway and auth define account and protected application routes | Evaluate authenticated caller context for each protected action | Pending CV-01. Approve client identity and session rules. |
+| Least-privilege access | Workflow, worker and event services have different roles | Limit each role to required actions and stores | Pending CV-06. Approve the service matrix. |
+| Workload identity | Worker agent and orchestrator exchange assignments and results | Establish separate evidence for legitimate service and worker identities | Pending CV-01. Choose the enrollment and rotation model. |
+| Resource-level authorization | Workflow repository carries user scope in selected methods | Allow a caller only the approved operation on the intended workflow or task | Pending CV-06. Agree on ownership and delegation. |
+| Separation of responsibilities | Worker service and standalone agent have distinct runtimes | Limit handler and registry permissions to their intended execution paths | Pending CV-06 and CV-07. Confirm which paths are deployed. |
+| Communication protection | HTTP, NATS, Redis and SQL interactions appear in source | Protect confidentiality and integrity according to the operating profile | Pending CV-04. Choose transport and storage controls. |
+| Service accountability | Event consumer persists execution events | Attribute key lifecycle transitions with stable actor and execution references | Pending CV-03. Approve retention and event coverage. |
+| Policy enforcement | Routing, task processing and state writes span components | Apply resource policy where the action occurs and restrict broker operations independently | Pending CV-06. Assign owners for API and broker enforcement. |
+| Monitoring and visibility | Source exposes execution history and worker signals | Observe denied operations, backlog, stale work and recovery outcomes with minimal data | Pending CV-03 and CV-05. Set alert and recovery expectations. |
+| Secure configuration management | Documented development topology and separate service clients | Approve and review workload permissions, secrets handling and effective deployment settings | Pending CV-01 and CV-04. Identify the deployment baseline and evidence owner. |
+
+Evidence anchors: [gateway](https://github.com/ampere207/atlas-flow/blob/ca82e5c5eee3fa195a031a541c9dee3f607e9edb/backend/gateway-service/cmd/main.go), [auth](https://github.com/ampere207/atlas-flow/blob/ca82e5c5eee3fa195a031a541c9dee3f607e9edb/backend/auth-service/cmd/main.go), [workflow repository](https://github.com/ampere207/atlas-flow/blob/ca82e5c5eee3fa195a031a541c9dee3f607e9edb/backend/workflow-service/internal/repository/workflow_repository.go), [agent](https://github.com/ampere207/atlas-flow/blob/ca82e5c5eee3fa195a031a541c9dee3f607e9edb/backend/cmd/worker-agent/main.go), [worker service](https://github.com/ampere207/atlas-flow/blob/ca82e5c5eee3fa195a031a541c9dee3f607e9edb/backend/worker-service/cmd/main.go), and [event subscriber](https://github.com/ampere207/atlas-flow/blob/ca82e5c5eee3fa195a031a541c9dee3f607e9edb/backend/event-service/internal/subscriber/nats_subscriber.go). See the [threat model](threat-model.md) and [service authorization matrix](service-authorization-matrix.csv) for resource scope.

@@ -28,7 +28,8 @@ Templates are available for [threat-model.md](../templates/threat-model.md), [ri
 |---|---|
 | [BillFlow](billflow/README.md) | [Threat model](billflow/threat-model.md), [executive summary](billflow/executive-summary.md), [risk register](billflow/risk-register.csv), [architecture](billflow/diagrams/architecture.svg) |
 | [HireMind AI](hiremind-ai/README.md) | [Threat model](hiremind-ai/threat-model.md), [privacy review](hiremind-ai/privacy-review.md), [executive summary](hiremind-ai/executive-summary.md), [risk register](hiremind-ai/risk-register.csv), [requirements](hiremind-ai/security-requirements.csv), [architecture](hiremind-ai/diagrams/architecture.svg) |
+| [Atlas Flow](atlas-flow/README.md) | [Threat model](atlas-flow/threat-model.md), [executive summary](atlas-flow/executive-summary.md), [risk register](atlas-flow/risk-register.csv), [requirements](atlas-flow/security-requirements.csv), [Zero Trust](atlas-flow/zero-trust-review.md), [service authorization](atlas-flow/service-authorization-matrix.csv), [architecture](atlas-flow/diagrams/architecture.svg) |
 
 ## Progress
 
-**In Progress.** BillFlow and HireMind AI have drafts pending author review. Atlas Flow and ChangeFlow remain planned.
+**In Progress.** BillFlow, HireMind AI and Atlas Flow have drafts pending author review. ChangeFlow remains planned.
