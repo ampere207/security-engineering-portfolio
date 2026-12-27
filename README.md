@@ -8,7 +8,7 @@ A practical portfolio for assessing software security, modeling threats, and ver
 |---|---|---|
 | [01-web-and-api-security](01-web-and-api-security/README.md) | Web and API controls, challenge notes, and defensive verification | In Progress |
 | [02-threat-modeling](02-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | In Progress |
-| [03-devsecops](03-devsecops/README.md) | UploadGuard CI, dependency inventory, and release controls | Planned |
+| [03-security-control-assessment](03-security-control-assessment/README.md) | ASVS and CIS control assessment for HireMind AI and Aegis | Planned |
 | [04-security-operations](04-security-operations/README.md) | Synthetic telemetry, detections, and incident response | Planned |
 | [05-ai-security](05-ai-security/README.md) | AgentBound authorization and approval checks | Planned |
 | [06-open-source](06-open-source/README.md) | Upstream contribution record | Planned |
