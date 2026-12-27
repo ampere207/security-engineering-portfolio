@@ -19,7 +19,7 @@ A practical portfolio for assessing software security, modeling threats, and ver
 | Project | Planned focus |
 |---|---|
 | [BillFlow](02-threat-modeling/billflow/README.md) | Subscription billing with simulated payments. Financial data integrity, authorization, accountability and business logic. |
-| [HireMind AI](https://github.com/ampere207/HireMind-AI) | Recruitment and AI processing boundaries, candidate data privacy and access control. |
+| [HireMind AI](02-threat-modeling/hiremind-ai/README.md) | Recruitment and AI processing boundaries, candidate data privacy and access control. |
 | [Atlas Flow](https://github.com/ampere207/atlas-flow) | Distributed workflow orchestration, service identity, message integrity, worker authorization, isolation and availability. |
 | [ChangeFlow](https://github.com/ampere207/ChangeFlow) | Change approvals, RBAC, separation of duties, accountability and governance. |
 

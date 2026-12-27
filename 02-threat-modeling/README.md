@@ -27,7 +27,8 @@ Templates are available for [threat-model.md](../templates/threat-model.md), [ri
 | Application | Review artifacts |
 |---|---|
 | [BillFlow](billflow/README.md) | [Threat model](billflow/threat-model.md), [executive summary](billflow/executive-summary.md), [risk register](billflow/risk-register.csv), [architecture](billflow/diagrams/architecture.svg) |
+| [HireMind AI](hiremind-ai/README.md) | [Threat model](hiremind-ai/threat-model.md), [privacy review](hiremind-ai/privacy-review.md), [executive summary](hiremind-ai/executive-summary.md), [risk register](hiremind-ai/risk-register.csv), [requirements](hiremind-ai/security-requirements.csv), [architecture](hiremind-ai/diagrams/architecture.svg) |
 
 ## Progress
 
-**In Progress.** BillFlow is a draft pending author review. HireMind AI, Atlas Flow and ChangeFlow remain planned.
+**In Progress.** BillFlow and HireMind AI have drafts pending author review. Atlas Flow and ChangeFlow remain planned.
