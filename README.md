@@ -7,12 +7,12 @@ A practical portfolio for assessing software security, modeling threats, and ver
 | Module | Scope | Status |
 |---|---|---|
 | [01-web-and-api-security](01-web-and-api-security/README.md) | Web and API controls, challenge notes, and defensive verification | In Progress |
-| [03-threat-modeling](03-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | Planned |
-| [04-secure-development](04-secure-development/README.md) | Aegis and UploadGuard defensive fixes and tests | Planned |
-| [05-devsecops](05-devsecops/README.md) | UploadGuard CI, dependency inventory, and release controls | Planned |
-| [06-security-operations](06-security-operations/README.md) | Synthetic telemetry, detections, and incident response | Planned |
-| [07-ai-security](07-ai-security/README.md) | AgentBound authorization and approval checks | Planned |
-| [08-open-source](08-open-source/README.md) | Upstream contribution record | Planned |
+| [02-threat-modeling](02-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | Planned |
+| [03-secure-development](03-secure-development/README.md) | Aegis and UploadGuard defensive fixes and tests | Planned |
+| [04-devsecops](04-devsecops/README.md) | UploadGuard CI, dependency inventory, and release controls | Planned |
+| [05-security-operations](05-security-operations/README.md) | Synthetic telemetry, detections, and incident response | Planned |
+| [06-ai-security](06-ai-security/README.md) | AgentBound authorization and approval checks | Planned |
+| [07-open-source](07-open-source/README.md) | Upstream contribution record | Planned |
 
 ## Architecture review projects
 
@@ -25,7 +25,7 @@ A practical portfolio for assessing software security, modeling threats, and ver
 
 ## Engineering and assessment methodology
 
-Define scope and requirements, document architecture and assumptions, prioritize risks, then trace mitigations through implementation and verification. Source changes and regression tests belong in the original application repositories. Use the [STRIDE methodology](03-threat-modeling/methodology.md) and [templates](templates/README.md) to document the work here.
+Define scope and requirements, document architecture and assumptions, prioritize risks, then trace mitigations through implementation and verification. Source changes and regression tests belong in the original application repositories. Use the [STRIDE methodology](02-threat-modeling/methodology.md) and [templates](templates/README.md) to document the work here.
 
 ## Evidence and verification
 

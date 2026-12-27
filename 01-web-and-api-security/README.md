@@ -2,18 +2,16 @@
 
 This module uses training challenges to understand where web and API controls fail and what an effective defense should enforce. The [Security Lab Journal](security-lab-journal/README.md) contains the challenge notes. First-party case studies will connect lessons from the labs to security requirements and regression tests in projects such as Aegis and UploadGuard.
 
-## Challenge coverage
+## Web security scope
 
-| Area | What the write-ups examine | Examples |
-|---|---|---|
-| Authentication and MFA | Server-side login decisions, pending verification state, password storage, and credential reuse | [CyberHeroes](security-lab-journal/tryhackme/cyberheroes.md), [No FA](security-lab-journal/cylab/no-fa.md), [Credential Stuffing](security-lab-journal/cylab/credential-stuffing.md) |
-| Authorization and business logic | Object ownership, server-side policy enforcement, and the difference between what the interface shows and what the server permits | [Corridor](security-lab-journal/tryhackme/corridor.md), [Hashgate](security-lab-journal/cylab/hashgate.md), [Fool’s Mate](security-lab-journal/tryhackme/fools-mate.md) |
-| Sessions and request trust | Session expiry and revocation, trustworthy rate-limit keys, and the limits of IP-based routing as a security control | [Old Sessions](security-lab-journal/cylab/old-sessions.md), [Crack the Gate 2](security-lab-journal/cylab/crack-the-gate-2.md), [North-South](security-lab-journal/cylab/north-south.md) |
-| Input handling and injection | Bound SQL parameters, restricted database permissions, and the boundary between template source and user-supplied data | [Secret Box](security-lab-journal/cylab/secret-box.md), [SQL Map 1](security-lab-journal/cylab/sql-map-1.md), [SSTI2](security-lab-journal/cylab/ssti2.md) |
-| Information disclosure | Sensitive data in cookies, HTML, diagnostic artifacts, and historical source revisions | [Cookie Monster Secret Recipe](security-lab-journal/cylab/cookie-monster-secret-recipe.md), [WebDecode](security-lab-journal/cylab/webdecode.md), [head-dump](security-lab-journal/cylab/head-dump.md), [Dev Diaries](security-lab-journal/tryhackme/dev-diaries.md) |
-| AI-backed web applications | Access to model-serving interfaces and where an application should enforce authorization before retrieving protected data | [Oracle 9](security-lab-journal/tryhackme/oracle-9.md) |
+- **Identity and sessions** — Server-side authentication, MFA, password storage, credential reuse, secure cookies, session expiry, and revocation.
+- **Authorization and business logic** — Object ownership, role and function permissions, server-side policy enforcement, and workflow rules.
+- **Input handling and injection prevention** — Input validation, parameterized SQL, safe template rendering, output encoding, and secure file handling.
+- **Browser and network trust** — HTTPS, CORS, Content Security Policy, trusted proxy boundaries, rate limiting, and the limits of IP-based controls.
+- **Information disclosure** — Sensitive data in responses, client assets, debug endpoints, diagnostic artifacts, and source history.
+- **AI-backed application boundaries** — Access to model-serving interfaces and application-level authorization before retrieving protected data.
 
-The journal currently includes CyLab and TryHackMe entries, including retrospectives based on research. PortSwigger Web Security Academy and OWASP Juice Shop can supplement the journal when a lab illustrates a control worth documenting. Additional web topics include HTTPS, secure cookie attributes, CORS, Content Security Policy, and safe file handling.
+The journal includes CyLab and TryHackMe entries, including research-based retrospectives. PortSwigger Web Security Academy and OWASP Juice Shop can supplement that coverage.
 
 ## Planned API training
 
