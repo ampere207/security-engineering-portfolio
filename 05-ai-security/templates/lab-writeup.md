@@ -1,21 +1,17 @@
 # Lab write-up
 
-## Identity and scope
+## Lab and learning objective
 
-Lab ID, official title, revision, model, defense mode and applicable framework categories.
+Record platform, official name, lab ID, URL, security concept, and the question you set out to answer. Identify the authorized lab boundaries.
 
-## Objective and trust boundaries
+## Personal observations and root cause
 
-Security property, protected asset, trusted component and untrusted input. Identify the underlying weakness and distinguish upstream documentation from your own observations.
+Record what you observed, the failed security property, and the evidence behind the root cause. Label facts from upstream documentation separately. Distinguish the observed lab impact from potential application or business impact.
 
-## Method and observations
+## Defensive controls and lessons
 
-Describe your authorized synthetic environment, the evidence you examined, what you expected and what you observed. Record limitations and a sanitized completion reference.
+Describe which component should enforce the control, the expected behavior, and any observed verification result. Record residual uncertainty and one lesson to carry into future work.
 
-## Impact, mitigation and verification
+## Completion evidence and references
 
-Explain business impact, the application control that should enforce the requirement, and a defensive verification criterion. Record the status and remaining risk.
-
-## Key lesson
-
-Explain what you would apply to another project and why.
+Link a sanitized completion reference and the applicable OWASP edition and category. Check platform disclosure rules. Keep flags, credentials, restricted solutions, raw captures, and personal information local.

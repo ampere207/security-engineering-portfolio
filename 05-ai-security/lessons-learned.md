@@ -1,3 +1,3 @@
 # Lessons learned
 
-Add takeaways after completing a lab and link the supporting write-up. Record which control made the decision, how it was verified, and where the same design principle applies. Keep model refusal, policy denial and successful legitimate behavior distinct.
+Add a takeaway after completing a hosted lab. Link the write-up and note which control owned the decision, what the evidence supports, and what remains uncertain. Distinguish model refusal, application policy enforcement, and normal allowed behavior.

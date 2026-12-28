@@ -1,15 +1,13 @@
 # AI security
 
-## AI Goat training
+Hosted AI application security training focuses on prompt injection, sensitive data, retrieval boundaries, tool authorization, output handling, and defensive controls.
 
-[AI Goat v2.0](aigoat/README.md) is the practical training platform for LLM application, RAG, agentic AI and MCP security. Start with the [roadmap](learning-roadmap.md), [catalog tracker](aigoat/lab-tracker.csv), and [Kali setup guide](aigoat/setup-guide.md). Record personal observations and defensive outcomes in the [assessment summary](evidence/assessment-summary.md) and [lessons learned](lessons-learned.md).
+- [Learning roadmap](learning-roadmap.md) and [platform comparison](platform-comparison.md)
+- [Lab tracker](lab-tracker.csv)
+- [PortSwigger Web LLM Attacks](portswigger/README.md), [DVLLM](dvllm/README.md), and [optional CyLab training](cylab/README.md)
+- [Write-up template](templates/lab-writeup.md), [defensive control assessment](defensive-security/control-assessment.md), and [lessons learned](lessons-learned.md)
+- [Completion register](evidence/completion-register.csv) and [assessment summary](evidence/assessment-summary.md)
 
-The mapping tables reproduce category IDs assigned in the pinned catalog. They describe training scope. For protocol design, consult the MCP Security Best Practices guidance alongside the OWASP risk categories.
+The [security-domain mapping](frameworks/security-domain-mapping.csv) records planned topics. The [OWASP mapping](frameworks/owasp-llm-mapping.csv) is reserved for completed labs with evidence. Cite the exact edition and category, starting with the [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/). Add Agentic or MCP mappings only when the observed lab behavior supports them.
 
-- [LLM Applications mapping](frameworks/owasp-llm-mapping.csv) · [OWASP LLM Top 10 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)
-- [Agentic Applications mapping](frameworks/agentic-ai-mapping.csv) · [OWASP Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
-- [MCP mapping](frameworks/mcp-security-mapping.csv) · [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/) · [MCP Security Best Practices, revision 2025-11-25](https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices)
-
-## Progress
-
-**Planned.** The AI Goat catalog and templates are ready. Lab setup, training, and defensive verification are pending.
+**Planned.** The PortSwigger catalog is ready. Individual DVLLM and CyLab entries are pending catalog verification. No hosted AI labs have a recorded completion.
