@@ -1,39 +1,42 @@
 # Security Engineering Portfolio
 
-A practical portfolio for assessing software security, modeling threats, and verifying defensive controls. Each case study connects an engineering decision to evidence at a specific source revision.
+Independent security engineering work by Aashrith. I use application source, architecture diagrams, and controlled lab evidence to explain how security controls should work, what the evidence supports, and where verification is still needed.
 
-## Areas of work
+## Start here
+
+| Work | What you can inspect |
+|---|---|
+| [4 STRIDE case studies](02-threat-modeling/README.md) | Source-pinned architecture and data flows, trust boundaries, risk registers, and proposed controls. The drafts cover billing integrity, candidate privacy, distributed service permissions, and change approvals. |
+| [2 application control assessments](03-security-control-assessment/executive-summary.md) | HireMind AI and Aegis, with 25 scoped OWASP ASVS requirements each and separate CIS safeguard mappings. Six synthetic checks passed at isolated handler or helper scope. Broader control verification remains pending. |
+| [Hands-on security journal](01-web-and-api-security/security-lab-journal/README.md) | CyLab and TryHackMe write-ups with observations, root-cause reasoning, and defensive takeaways. |
+| [4 DVLLM lab write-ups](05-ai-security/dvllm/lab-index.md) | Author-reported training completions covering prompt injection, unsafe output handling, model resource consumption, and model supply chain trust. |
+
+## Architecture case studies
+
+| Application | Security question |
+|---|---|
+| [BillFlow](02-threat-modeling/billflow/README.md) | How should simulated subscription billing preserve authorization, invoice integrity, and accountability across retries? |
+| [HireMind AI](02-threat-modeling/hiremind-ai/README.md) | How should a recruiting system govern access to candidate profiles, embeddings, rankings, and CSV exports? |
+| [Atlas Flow](02-threat-modeling/atlas-flow/README.md) | What should each service and worker be allowed to do across HTTP, NATS, and shared stores? |
+| [ChangeFlow](02-threat-modeling/changeflow/README.md) | How should project roles, artifact versions, and separation of duties govern approval and audit decisions? |
+
+![BillFlow architecture showing the browser, Next.js application, and Supabase PostgreSQL across logical trust boundaries](02-threat-modeling/billflow/diagrams/architecture.svg)
+
+*BillFlow architecture at the reviewed source revision. The [case study](02-threat-modeling/billflow/README.md) includes the editable diagram and detailed data flows.*
+
+## Portfolio map
 
 | Module | Scope | Status |
 |---|---|---|
-| [01-web-and-api-security](01-web-and-api-security/README.md) | Web and API controls, challenge notes, and defensive verification | In Progress |
-| [02-threat-modeling](02-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | In Progress |
-| [03-security-control-assessment](03-security-control-assessment/README.md) | ASVS and CIS control assessment for HireMind AI and Aegis | In Progress |
-| [04-security-operations](04-security-operations/README.md) | Synthetic telemetry, detections, and incident response | Planned |
-| [05-ai-security](05-ai-security/README.md) | Hosted PortSwigger and DVLLM AI security training and defensive verification | In Progress |
-| [06-open-source](06-open-source/README.md) | Upstream contribution record | Planned |
+| [01 · Web and API Security](01-web-and-api-security/README.md) | Web and API controls, training notes, and defensive verification | In Progress |
+| [02 · Threat Modeling](02-threat-modeling/README.md) | Source-pinned STRIDE models with privacy, IAM, and service authorization reviews where relevant | In Progress |
+| [03 · Security Control Assessment](03-security-control-assessment/README.md) | OWASP ASVS, CIS safeguards, and scoped verification for HireMind AI and Aegis | In Progress |
+| [04 · Security Operations](04-security-operations/README.md) | Synthetic telemetry, detection, and incident response | Planned |
+| [05 · AI Security](05-ai-security/README.md) | Hosted DVLLM and PortSwigger training, framework mappings, and proposed defenses | In Progress |
+| [06 · Open Source](06-open-source/README.md) | Upstream contribution records and maintainer feedback | Planned |
 
-## Architecture review projects
+## How to read the evidence
 
-| Project | Planned focus |
-|---|---|
-| [BillFlow](02-threat-modeling/billflow/README.md) | Subscription billing with simulated payments. Financial data integrity, authorization, accountability and business logic. |
-| [HireMind AI](02-threat-modeling/hiremind-ai/README.md) | Recruitment and AI processing boundaries, candidate data privacy and access control. |
-| [Atlas Flow](02-threat-modeling/atlas-flow/README.md) | Distributed workflow orchestration, service identity, message integrity, worker authorization, isolation and availability. |
-| [ChangeFlow](02-threat-modeling/changeflow/README.md) | Change approvals, RBAC, separation of duties, accountability and governance. |
+Threat models pin the reviewed source revision and identify the design decisions that still need owner input. Control assessments distinguish source observations from executed checks and document their scope. Training write-ups record reported outcomes and the evidence available for each one. The portfolio uses sanitized artifacts and synthetic fixtures where applicable. [Evidence register](evidence-register.csv)
 
-## Engineering and assessment methodology
-
-Define scope and requirements, document architecture and assumptions, prioritize risks, then trace mitigations through implementation and verification. Source changes and regression tests belong in the original application repositories. Use the [STRIDE methodology](02-threat-modeling/methodology.md) and [templates](templates/README.md) to document the work here.
-
-## Evidence and verification
-
-**Planned** means scope is proposed. **In Progress** means work has started. **Completed** means the intended artifact exists. **Verified** means cited evidence supports the stated result. Label training, simulations, and design hypotheses in the artifact. Link revisions, commits, pull requests, diagrams, reports and CI runs where available. Log supported measurements in the [evidence register](evidence-register.csv).
-
-## Security and privacy
-
-Use synthetic data when possible. Keep raw captures, credentials and working notes local. Review sanitized excerpts for identifiers, secrets and confidential details before publishing. Use an upstream private channel for responsible disclosure.
-
-## Additional training
-
-TryHackMe, PortSwigger and CyLab challenge notes are in the [Security Lab Journal](01-web-and-api-security/security-lab-journal/README.md).
+**Planned** marks scoped work. **In Progress** means work has started. **Completed** marks a finished deliverable or recorded lab completion. **Verified** applies when reproducible evidence supports the stated result. [STRIDE methodology](02-threat-modeling/methodology.md) · [Control assessment methodology](03-security-control-assessment/methodology.md) · [Documentation templates](templates/README.md)
