@@ -1,1 +1,2 @@
 Lab ID,Framework,Version,Category ID,Mapping rationale,Evidence reference
+DVLLM-LLM01-01,OWASP Top 10 for LLM Applications,2025,LLM01,User input changed chatbot behavior and the reply disclosed a restricted promotion.,dvllm/writeups/prompt-injection-basic.md#completion-evidence-and-references

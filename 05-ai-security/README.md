@@ -10,4 +10,4 @@ Hosted AI application security training focuses on prompt injection, sensitive d
 
 The [security-domain mapping](frameworks/security-domain-mapping.csv) records planned topics. The [OWASP mapping](frameworks/owasp-llm-mapping.csv) is reserved for completed labs with evidence. Cite the exact edition and category, starting with the [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/). Add Agentic or MCP mappings only when the observed lab behavior supports them.
 
-**Planned.** The PortSwigger catalog is ready. Individual DVLLM and CyLab entries are pending catalog verification. No hosted AI labs have a recorded completion.
+**In Progress.** One DVLLM completion is recorded as author-reported. See the [write-up](dvllm/writeups/prompt-injection-basic.md). Other DVLLM and CyLab catalog entries remain pending verification.

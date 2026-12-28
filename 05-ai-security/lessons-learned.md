@@ -1,3 +1,3 @@
 # Lessons learned
 
-Add a takeaway after completing a hosted lab. Link the write-up and note which control owned the decision, what the evidence supports, and what remains uncertain. Distinguish model refusal, application policy enforcement, and normal allowed behavior.
+- **Promotion eligibility belongs in the application.** Keep restricted coupon values out of model context. Enforce eligibility at disclosure and redemption. This is a proposed defense for the author-reported lab result. [DVLLM prompt injection write-up](dvllm/writeups/prompt-injection-basic.md)
