@@ -9,3 +9,4 @@ Once the signed-in catalog is available, transcribe exact metadata for selected 
 | Lab | Status | Difficulty |
 |---|---|---|
 | [DVLLM-LLM01-01 · Prompt Injection Basic](writeups/prompt-injection-basic.md) | Completed, author-reported | Pending signed-in catalog verification |
+| [DVLLM-OUTPUT-01 · Insecure Output Handling - Basic](writeups/insecure-output-handling-basic.md) | Completed, platform status supplied | Low |

@@ -1,2 +1,3 @@
 Lab ID,Platform,Date completed,Completion evidence reference,Write-up reference,Verification status,Notes
 DVLLM-LLM01-01,DVLLM,2026-12-28,dvllm/writeups/prompt-injection-basic.md#completion-evidence-and-references,dvllm/writeups/prompt-injection-basic.md,NOT VERIFIED,Author reported completion and disclosure of a coupon for a 90% discount.
+DVLLM-OUTPUT-01,DVLLM,2026-12-28,dvllm/writeups/insecure-output-handling-basic.md#completion-evidence-and-references,dvllm/writeups/insecure-output-handling-basic.md,NOT VERIFIED,Author supplied platform completion and success status. Independent account verification pending.

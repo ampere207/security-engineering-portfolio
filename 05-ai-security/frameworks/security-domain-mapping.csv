@@ -8,3 +8,4 @@ PS-LLM-06,Sensitive data and outbound disclosure,https://portswigger.net/web-sec
 PS-LLM-07,Defense limits and data minimization,https://portswigger.net/web-security/llm-attacks/ai-powered-scanner-vulnerabilities/lab-bypassing-ai-scanner-defenses-to-exfiltrate-sensitive-information
 PS-LLM-08,Agent network access and downstream boundaries,https://portswigger.net/web-security/llm-attacks/ai-powered-scanner-vulnerabilities/lab-exploiting-target-website-vulnerabilities-to-bypass-restrictions
 DVLLM-LLM01-01,Direct prompt injection and sensitive information disclosure,dvllm/writeups/prompt-injection-basic.md#completion-evidence-and-references
+DVLLM-OUTPUT-01,Improper output handling and cross-site scripting,dvllm/writeups/insecure-output-handling-basic.md#completion-evidence-and-references

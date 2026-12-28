@@ -3,3 +3,4 @@
 Add one sanitized write-up per personally completed lab using the [module template](../../templates/lab-writeup.md). Respect the platform’s disclosure rules and keep restricted details local.
 
 - [Prompt Injection Basic](prompt-injection-basic.md)
+- [Insecure Output Handling - Basic](insecure-output-handling-basic.md)
