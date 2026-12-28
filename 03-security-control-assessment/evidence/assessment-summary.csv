@@ -1,2 +1,3 @@
 Application,Reviewed revision,Unique applicable controls,PASS,FAIL,PARTIAL,NOT APPLICABLE,NOT VERIFIED,CIS mappings,Isolated handler checks
 HireMind AI,38fa36a465d8513e9e156878a59f7f79fc16baeb,25,0,0,12,0,13,8,3
+Aegis,daee26327765ce246e89724f51eda9f382e0ec33,25,0,0,18,0,7,8,3

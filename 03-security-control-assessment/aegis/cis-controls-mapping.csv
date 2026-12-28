@@ -1,0 +1,9 @@
+Safeguard ID,Framework version,Scope,Related control IDs,Verification status,Evidence or next check
+3.3,8.1,Data access permissions,"AG-ASVS-13, AG-ASVS-14, AG-ASVS-15",NOT VERIFIED,"Approve storage, API and workspace access scopes."
+3.4,8.1,Retention,"AG-ASVS-22, AG-ASVS-23",NOT VERIFIED,"Approve repository, graph, cache and model context lifecycle."
+3.7,8.1,Classification,"AG-ASVS-22, AG-ASVS-23",NOT VERIFIED,Approve a sensitive artifact inventory.
+3.10,8.1,Transport protection,AG-ASVS-20,NOT VERIFIED,Verify a redacted deployment baseline.
+6.8,8.1,Role-based access,"AG-ASVS-13, AG-ASVS-14, AG-ASVS-15, AG-ASVS-19",NOT VERIFIED,"Approve user, worker and upstream repository permission rules."
+8.2,8.1,Audit logging,"AG-ASVS-24, AG-ASVS-25",NOT VERIFIED,"Confirm event coverage, destinations and allowed fields."
+16.4,8.1,Third-party software inventory,,NOT VERIFIED,Review dependency inventories from the pinned manifests: https://github.com/ampere207/aegis/blob/daee26327765ce246e89724f51eda9f382e0ec33/backend/pyproject.toml https://github.com/ampere207/aegis/blob/daee26327765ce246e89724f51eda9f382e0ec33/frontend/package-lock.json
+16.7,8.1,Infrastructure hardening,"AG-ASVS-20, AG-ASVS-21",NOT VERIFIED,Review approved runtime and worker isolation profiles.

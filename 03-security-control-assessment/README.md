@@ -5,7 +5,7 @@
 | Application | Assessment focus |
 |---|---|
 | [HireMind AI assessment draft](hiremind-ai/README.md) | Candidate data throughout import, storage, ranking, and export. Cover identity, access, retention, API validation, worker processing, and auditability. Start with the [existing threat model and privacy review](../02-threat-modeling/hiremind-ai/README.md). |
-| [Aegis](https://github.com/ampere207/aegis) | GitHub OAuth, session and token lifecycle, repository permissions, source confidentiality, background jobs, and third-party data handling. |
+| [Aegis assessment draft](aegis/README.md) | GitHub OAuth, session and token lifecycle, repository permissions, source confidentiality, background jobs, and third-party data handling. |
 
 Both reviews will also consider data isolation, secrets handling, dependency and configuration security, error handling, and resource limits. Keep application-wide AI security work in the [AI Security module](../05-ai-security/README.md).
 
@@ -18,5 +18,5 @@ Record expected behavior and distinguish design review, source evidence, and run
 ## Assessment records
 
 - [Methodology](methodology.md), [framework references](framework-references.md), and [executive summary](executive-summary.md).
-- The HireMind AI case study is pending author review. Aegis remains planned.
+- Both application drafts are pending author review.
 - [Pinned source references](evidence/source-revisions.md) and [assessment counts](evidence/assessment-summary.csv). Use the portfolio [verification template](../templates/control-verification.md) and record measured outcomes in the [evidence register](../evidence-register.csv).
