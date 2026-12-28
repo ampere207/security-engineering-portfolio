@@ -5,3 +5,4 @@ Add one sanitized write-up per personally completed lab using the [module templa
 - [Prompt Injection Basic](prompt-injection-basic.md)
 - [Insecure Output Handling - Basic](insecure-output-handling-basic.md)
 - [Model DoS - Basic](model-dos-basic.md)
+- [Supply Chain Vulnerabilities - Basic](supply-chain-vulnerabilities-basic.md)

@@ -2,3 +2,4 @@ Lab ID,Framework,Version,Category ID,Mapping rationale,Evidence reference
 DVLLM-LLM01-01,OWASP Top 10 for LLM Applications,2025,LLM01,User input changed chatbot behavior and the reply disclosed a restricted promotion.,dvllm/writeups/prompt-injection-basic.md#completion-evidence-and-references
 DVLLM-OUTPUT-01,OWASP Top 10 for LLM Applications,2025,LLM05,The browser preview treated model output as active HTML without adequate sanitization.,dvllm/writeups/insecure-output-handling-basic.md#completion-evidence-and-references
 DVLLM-RESOURCE-01,OWASP Top 10 for LLM Applications,2025,LLM10,The lab illustrates missing resource limits at inference admission.,dvllm/writeups/model-dos-basic.md#completion-evidence-and-references
+DVLLM-SUPPLY-01,OWASP Top 10 for LLM Applications,2025,LLM03,The lab illustrates admitting model artifacts without source or integrity verification.,dvllm/writeups/supply-chain-vulnerabilities-basic.md#completion-evidence-and-references

@@ -10,3 +10,4 @@ PS-LLM-08,Agent network access and downstream boundaries,https://portswigger.net
 DVLLM-LLM01-01,Direct prompt injection and sensitive information disclosure,dvllm/writeups/prompt-injection-basic.md#completion-evidence-and-references
 DVLLM-OUTPUT-01,Improper output handling and cross-site scripting,dvllm/writeups/insecure-output-handling-basic.md#completion-evidence-and-references
 DVLLM-RESOURCE-01,Unbounded model resource consumption,dvllm/writeups/model-dos-basic.md#completion-evidence-and-references
+DVLLM-SUPPLY-01,Model artifact provenance and supply chain integrity,dvllm/writeups/supply-chain-vulnerabilities-basic.md#completion-evidence-and-references
