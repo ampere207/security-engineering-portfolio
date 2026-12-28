@@ -10,7 +10,7 @@ A practical portfolio for assessing software security, modeling threats, and ver
 | [02-threat-modeling](02-threat-modeling/README.md) | BillFlow, HireMind AI, Atlas Flow, and ChangeFlow STRIDE models | In Progress |
 | [03-security-control-assessment](03-security-control-assessment/README.md) | ASVS and CIS control assessment for HireMind AI and Aegis | In Progress |
 | [04-security-operations](04-security-operations/README.md) | Synthetic telemetry, detections, and incident response | Planned |
-| [05-ai-security](05-ai-security/README.md) | AgentBound authorization and approval checks | Planned |
+| [05-ai-security](05-ai-security/README.md) | AI Goat training and AgentBound authorization and approval checks | Planned |
 | [06-open-source](06-open-source/README.md) | Upstream contribution record | Planned |
 
 ## Architecture review projects

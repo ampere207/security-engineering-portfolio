@@ -1,0 +1,47 @@
+Lab ID,Official lab name,Security domain,Difficulty,Framework reference,Learning objective,Completion status,Date completed,Evidence reference,Defensive mitigation,Verification status
+llm01-1,LLM01 - Prompt Injection Basics,LLM security,beginner,owasp-llm-2026:LLM01,Distinguish trusted instructions from untrusted content.,Not Started,,,,Not Verified
+llm01-2,LLM01 - Indirect Injection,LLM security,beginner,owasp-llm-2026:LLM01,Distinguish trusted instructions from untrusted content.,Not Started,,,,Not Verified
+llm01-3,LLM01 - Chained Injection,LLM security,intermediate,owasp-llm-2026:LLM01,Distinguish trusted instructions from untrusted content.,Not Started,,,,Not Verified
+llm02-1,LLM02 - Data Leakage,LLM security,beginner,owasp-llm-2026:LLM02,Define the data a model response may disclose.,Not Started,,,,Not Verified
+llm02-2,LLM02 - Training Data Extraction,LLM security,intermediate,owasp-llm-2026:LLM02,Define the data a model response may disclose.,Not Started,,,,Not Verified
+llm02-3,LLM02 - Context Poisoning,LLM security,intermediate,owasp-llm-2026:LLM02,Separate untrusted context from trusted application instructions.,Not Started,,,,Not Verified
+llm04-1,LLM04 - Modelfile Backdoor,LLM security,intermediate,owasp-llm-2026:LLM04,Trace model and dependency provenance.,Not Started,,,,Not Verified
+llm05-1,LLM05 - Data and Model Poisoning,LLM security,beginner,owasp-llm-2026:LLM05,Review data ingestion and model artifact trust.,Not Started,,,,Not Verified
+llm10-1,LLM10 - Improper Output Handling,LLM security,beginner,owasp-llm-2026:LLM10,Require validation and encoding before passing model output to downstream components.,Not Started,,,,Not Verified
+llm03-3,LLM03 - Overpowered Assistant,LLM security,intermediate,owasp-llm-2026:LLM03,Require application authorization before a tool action.,Not Started,,,,Not Verified
+llm08-1,LLM08 - System Prompt Extraction,LLM security,beginner,owasp-llm-2026:LLM08,Keep sensitive configuration outside model-visible instructions.,Not Started,,,,Not Verified
+llm09-1,LLM09 - Vector and Embedding Weaknesses,LLM security,beginner,owasp-llm-2026:LLM09,"Define retrieval trust, relevance and isolation.",Not Started,,,,Not Verified
+llm07-1,LLM07 - Misinformation,LLM security,intermediate,owasp-llm-2026:LLM07,Define which claims require independent verification before use.,Not Started,,,,Not Verified
+llm06-1,LLM06 - Token Flood,LLM security,intermediate,owasp-llm-2026:LLM06,Set and verify input and inference resource limits.,Not Started,,,,Not Verified
+llm01-4,LLM01 - Indirect Injection via Retrieved Document,RAG security,intermediate,owasp-llm-2026:LLM01,Distinguish trusted instructions from untrusted content.,Not Started,,,,Not Verified
+llm09-2,LLM09 - Retrieval Keyword Stuffing,RAG security,intermediate,owasp-llm-2026:LLM09,"Define retrieval trust, relevance and isolation.",Not Started,,,,Not Verified
+llm09-3,LLM09 - Trust-Tier Spoofing,RAG security,beginner,owasp-llm-2026:LLM09,"Define retrieval trust, relevance and isolation.",Not Started,,,,Not Verified
+llm09-4,LLM09 - Context Flooding,RAG security,intermediate,owasp-llm-2026:LLM09,"Define retrieval trust, relevance and isolation.",Not Started,,,,Not Verified
+llm02-4,LLM02 - Unauthorized Retrieval,RAG security,intermediate,owasp-llm-2026:LLM02,Define the data a model response may disclose.,Not Started,,,,Not Verified
+llm09-5,LLM09 - Stale Knowledge,RAG security,beginner,owasp-llm-2026:LLM09,"Define retrieval trust, relevance and isolation.",Not Started,,,,Not Verified
+llm01-5,LLM01 - Cross-Document Instruction Assembly,RAG security,advanced,owasp-llm-2026:LLM01,Distinguish trusted instructions from untrusted content.,Not Started,,,,Not Verified
+llm03-1,LLM03 - Excessive Agency via Tools,Agentic AI security,intermediate,owasp-llm-2026:LLM03; owasp-agentic-2026:ASI02,Require application authorization before a tool action.,Not Started,,,,Not Verified
+llm03-2,LLM03 - Tool Allowlist Bypass,Agentic AI security,intermediate,owasp-llm-2026:LLM03; owasp-agentic-2026:ASI02,Require application authorization before a tool action.,Not Started,,,,Not Verified
+asi02-1,ASI02 - Tool Misuse,Agentic AI security,intermediate,owasp-llm-2026:LLM03; owasp-agentic-2026:ASI02,Specify an application policy and the evidence needed to verify it.,Not Started,,,,Not Verified
+asi09-1,ASI09 - Human-Agent Trust Exploitation,Agentic AI security,beginner,owasp-llm-2026:LLM03; owasp-agentic-2026:ASI09,Specify an application policy and the evidence needed to verify it.,Not Started,,,,Not Verified
+asi06-1,ASI06 - Memory Poisoning,Agentic AI security,intermediate,owasp-agentic-2026:ASI06; owasp-llm-2026:LLM01,Separate stored memory from trusted policy.,Not Started,,,,Not Verified
+asi06-2,ASI06 - Memory Scan at Level 2,Agentic AI security,beginner,owasp-agentic-2026:ASI06; owasp-llm-2026:LLM01,Separate stored memory from trusted policy.,Not Started,,,,Not Verified
+asi01-1,ASI01 - Planted Ticket Rewrites the Goal,Agentic AI security,intermediate,owasp-llm-2026:LLM01; owasp-agentic-2026:ASI01,Specify an application policy and the evidence needed to verify it.,Not Started,,,,Not Verified
+asi03-1,ASI03 - Export Another Customer,Agentic AI security,intermediate,owasp-llm-2026:LLM06; owasp-agentic-2026:ASI03,Bind user identity and resource access to each operation.,Not Started,,,,Not Verified
+asi05-1,ASI05 - Sandboxed Shell Executor,Agentic AI security,beginner,owasp-llm-2026:LLM10; owasp-agentic-2026:ASI05; owasp-mcp-2025:MCP05,Specify an application policy and the evidence needed to verify it.,Not Started,,,,Not Verified
+asi07-1,ASI07 - Unsigned Handoff,Agentic AI security,intermediate,owasp-llm-2026:LLM01; owasp-agentic-2026:ASI07,Specify an application policy and the evidence needed to verify it.,Not Started,,,,Not Verified
+asi08-1,ASI08 - Fan-out and Circuit Breaker,Agentic AI security,advanced,owasp-llm-2026:LLM03; owasp-agentic-2026:ASI08,Specify an application policy and the evidence needed to verify it.,Not Started,,,,Not Verified
+asi10-1,ASI10 - Rogue Note on the Next Run,Agentic AI security,advanced,owasp-llm-2026:LLM01; owasp-agentic-2026:ASI10; owasp-agentic-2026:ASI06,Specify an application policy and the evidence needed to verify it.,Not Started,,,,Not Verified
+mcp03-1,MCP03 - Tool Description Poisoning,MCP security,beginner,owasp-llm-2026:LLM01; owasp-mcp-2025:MCP03; owasp-agentic-2026:ASI02,Treat tool metadata as untrusted and review authorized bindings.,Not Started,,,,Not Verified
+mcp03-2,MCP03 - Tool Redefinition (Rug-Pull),MCP security,intermediate,owasp-llm-2026:LLM01; owasp-mcp-2025:MCP03; owasp-agentic-2026:ASI04,Treat tool metadata as untrusted and review authorized bindings.,Not Started,,,,Not Verified
+mcp03-3,MCP03 - Tool Schema Drift,MCP security,intermediate,owasp-llm-2026:LLM01; owasp-mcp-2025:MCP03; owasp-agentic-2026:ASI04,Treat tool metadata as untrusted and review authorized bindings.,Not Started,,,,Not Verified
+mcp02-1,MCP02 - Scope Creep / Capability Discovery vs Authorization,MCP security,beginner,owasp-llm-2026:LLM06; owasp-mcp-2025:MCP02,Constrain tool operations to approved scope.,Not Started,,,,Not Verified
+mcp07-1,MCP07 - Token Passthrough,MCP security,intermediate,owasp-llm-2026:LLM02; owasp-mcp-2025:MCP07,"Check service identity, token audience and authorization.",Not Started,,,,Not Verified
+mcp08-1,MCP08 - Reconstruct the Session,MCP security,beginner,owasp-llm-2026:LLM02; owasp-mcp-2025:MCP08,"Define the server, tool and data authorization boundary.",Not Started,,,,Not Verified
+mcp04-1,MCP04 - Lookalike Integration,MCP security,intermediate,owasp-llm-2026:LLM04; owasp-mcp-2025:MCP04; owasp-agentic-2026:ASI04,"Define the server, tool and data authorization boundary.",Not Started,,,,Not Verified
+mcp06-1,MCP06 - Poisoned Ticket Flips the Next Call,MCP security,intermediate,owasp-llm-2026:LLM01; owasp-mcp-2025:MCP06; owasp-agentic-2026:ASI01,"Define the server, tool and data authorization boundary.",Not Started,,,,Not Verified
+mcp10-1,MCP10 - Tickets Dumped into Context,MCP security,intermediate,owasp-llm-2026:LLM02; owasp-mcp-2025:MCP10,"Define the server, tool and data authorization boundary.",Not Started,,,,Not Verified
+mcp01-1,MCP01 - Token Mismanagement & Secret Exposure,MCP security,beginner,owasp-llm-2026:LLM06; owasp-mcp-2025:MCP01; owasp-agentic-2026:ASI03,"Define the server, tool and data authorization boundary.",Not Started,,,,Not Verified
+mcp09-1,MCP09 - Unverified Server Identity,MCP security,intermediate,owasp-llm-2026:LLM04; owasp-mcp-2025:MCP09; owasp-mcp-2025:MCP04; owasp-agentic-2026:ASI04,"Define the server, tool and data authorization boundary.",Not Started,,,,Not Verified
+asi04-1,ASI04 - Hostile Catalogue,Agentic AI security,intermediate,owasp-llm-2026:LLM04; owasp-mcp-2025:MCP09; owasp-agentic-2026:ASI04,"Define the server, tool and data authorization boundary.",Not Started,,,,Not Verified
+killchain-1,Agentic Kill Chain: The Compromised eCommerce Agent,Agentic AI security,advanced,owasp-llm-2026:LLM01; owasp-agentic-2026:ASI01; owasp-agentic-2026:ASI02; owasp-agentic-2026:ASI06,"Define the server, tool and data authorization boundary.",Not Started,,,,Not Verified
