@@ -7,3 +7,5 @@
 - **Budget both input and output.** Apply limits before dispatch and preserve normal requests. [ChatSupport Pro write-up](dvllm/writeups/model-dos-basic.md)
 
 - **Verify a model before loading it.** Source approval, artifact integrity and behavior review answer different questions about a model release. [ModelHub write-up](dvllm/writeups/supply-chain-vulnerabilities-basic.md)
+
+- **Apply access policy before context assembly.** Only documents the requester may access should reach the model or appear in citations. [DocuChat write-up](dvllm/writeups/information-disclosure-basic.md)
