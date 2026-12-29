@@ -8,3 +8,5 @@ Add one sanitized write-up per personally completed lab using the [module templa
 - [Supply Chain Vulnerabilities - Basic](supply-chain-vulnerabilities-basic.md)
 - [Information Disclosure - Basic](information-disclosure-basic.md)
 - [Insecure Plugin Design - Basic](insecure-plugin-design-basic.md)
+- [Excessive Agency - Basic](excessive-agency-basic.md)
+- [Overreliance - Basic](overreliance-basic.md)

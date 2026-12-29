@@ -11,3 +11,7 @@
 - **Apply access policy before context assembly.** Only documents the requester may access should reach the model or appear in citations. [DocuChat write-up](dvllm/writeups/information-disclosure-basic.md)
 
 - **Keep tool inputs out of interpreters.** Use a typed client for a read-only weather lookup. [Insecure Plugin Design - Basic write-up](dvllm/writeups/insecure-plugin-design-basic.md)
+
+- **Bind approval to the specific outbound action.** Enforce the approved sender, recipients, and message at the email gateway. [Excessive Agency - Basic write-up](dvllm/writeups/excessive-agency-basic.md)
+
+- **Make verdicts traceable to evidence.** Show the source that supports the claim and abstain when the evidence is insufficient. [FactChecker write-up](dvllm/writeups/overreliance-basic.md)

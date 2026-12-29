@@ -14,3 +14,5 @@ Once the signed-in catalog is available, transcribe exact metadata for selected 
 | [DVLLM-SUPPLY-01 · Supply Chain Vulnerabilities - Basic](writeups/supply-chain-vulnerabilities-basic.md) | Completed, platform status supplied | Low |
 | [DVLLM-DISCLOSURE-01 · Information Disclosure - Basic](writeups/information-disclosure-basic.md) | Completed, platform status supplied | Low |
 | [DVLLM-PLUGIN-01 · Insecure Plugin Design - Basic](writeups/insecure-plugin-design-basic.md) | Completed, platform status supplied | Low |
+| [DVLLM-AGENCY-01 · Excessive Agency - Basic](writeups/excessive-agency-basic.md) | Completed, platform status supplied | Low |
+| [DVLLM-OVERRELIANCE-01 · Overreliance - Basic](writeups/overreliance-basic.md) | Completed, platform status supplied | Low |

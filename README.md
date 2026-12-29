@@ -9,7 +9,7 @@ Independent security engineering work by Aashrith. I use application source, arc
 | [4 STRIDE case studies](02-threat-modeling/README.md) | Source-pinned architecture and data flows, trust boundaries, risk registers, and proposed controls. The drafts cover billing integrity, candidate privacy, distributed service permissions, and change approvals. |
 | [2 application control assessments](03-security-control-assessment/executive-summary.md) | HireMind AI and Aegis, with 25 scoped OWASP ASVS requirements each and separate CIS safeguard mappings. Six synthetic checks passed at isolated handler or helper scope. Broader control verification remains pending. |
 | [Hands-on security journal](01-web-and-api-security/security-lab-journal/README.md) | CyLab and TryHackMe write-ups with observations, root-cause reasoning, and defensive takeaways. |
-| [6 DVLLM lab write-ups](05-ai-security/dvllm/lab-index.md) | Author-reported training completions covering prompt injection, unsafe output handling, resource budgets, supply chain trust, retrieval access, and plugin boundaries. |
+| [8 DVLLM lab write-ups](05-ai-security/dvllm/lab-index.md) | Author-reported training completions covering prompt injection, unsafe output handling, resource budgets, supply chain trust, retrieval access, plugin boundaries, approval for outbound actions, and source grounding. |
 
 ## Architecture case studies
 
