@@ -7,3 +7,4 @@ Add one sanitized write-up per personally completed lab using the [module templa
 - [Model DoS - Basic](model-dos-basic.md)
 - [Supply Chain Vulnerabilities - Basic](supply-chain-vulnerabilities-basic.md)
 - [Information Disclosure - Basic](information-disclosure-basic.md)
+- [Insecure Plugin Design - Basic](insecure-plugin-design-basic.md)

@@ -13,3 +13,4 @@ Once the signed-in catalog is available, transcribe exact metadata for selected 
 | [DVLLM-RESOURCE-01 · Model DoS - Basic](writeups/model-dos-basic.md) | Completed, platform status supplied | Low |
 | [DVLLM-SUPPLY-01 · Supply Chain Vulnerabilities - Basic](writeups/supply-chain-vulnerabilities-basic.md) | Completed, platform status supplied | Low |
 | [DVLLM-DISCLOSURE-01 · Information Disclosure - Basic](writeups/information-disclosure-basic.md) | Completed, platform status supplied | Low |
+| [DVLLM-PLUGIN-01 · Insecure Plugin Design - Basic](writeups/insecure-plugin-design-basic.md) | Completed, platform status supplied | Low |

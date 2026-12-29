@@ -12,3 +12,4 @@ DVLLM-OUTPUT-01,Improper output handling and cross-site scripting,dvllm/writeups
 DVLLM-RESOURCE-01,Unbounded model resource consumption,dvllm/writeups/model-dos-basic.md#completion-evidence-and-references
 DVLLM-SUPPLY-01,Model artifact provenance and supply chain integrity,dvllm/writeups/supply-chain-vulnerabilities-basic.md#completion-evidence-and-references
 DVLLM-DISCLOSURE-01,RAG retrieval authorization and data isolation,dvllm/writeups/information-disclosure-basic.md#completion-evidence-and-references
+DVLLM-PLUGIN-01,Plugin input boundaries and shell command injection,dvllm/writeups/insecure-plugin-design-basic.md#completion-evidence-and-references
