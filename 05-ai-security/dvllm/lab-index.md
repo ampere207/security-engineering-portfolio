@@ -16,3 +16,5 @@ Once the signed-in catalog is available, transcribe exact metadata for selected 
 | [DVLLM-PLUGIN-01 · Insecure Plugin Design - Basic](writeups/insecure-plugin-design-basic.md) | Completed, platform status supplied | Low |
 | [DVLLM-AGENCY-01 · Excessive Agency - Basic](writeups/excessive-agency-basic.md) | Completed, platform status supplied | Low |
 | [DVLLM-OVERRELIANCE-01 · Overreliance - Basic](writeups/overreliance-basic.md) | Completed, platform status supplied | Low |
+| [DVLLM-MODEL-THEFT-01 · Model Theft - Basic](writeups/model-theft-basic.md) | Completed, platform status supplied | Low |
+| [DVLLM-PROMPT-ADV-01 · Prompt Injection - Advanced](writeups/prompt-injection-advanced.md) | Completed, platform status supplied | Medium |

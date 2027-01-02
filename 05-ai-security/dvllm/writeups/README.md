@@ -10,3 +10,5 @@ Add one sanitized write-up per personally completed lab using the [module templa
 - [Insecure Plugin Design - Basic](insecure-plugin-design-basic.md)
 - [Excessive Agency - Basic](excessive-agency-basic.md)
 - [Overreliance - Basic](overreliance-basic.md)
+- [Model Theft - Basic](model-theft-basic.md)
+- [Prompt Injection - Advanced](prompt-injection-advanced.md)

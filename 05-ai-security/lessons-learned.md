@@ -15,3 +15,7 @@
 - **Bind approval to the specific outbound action.** Enforce the approved sender, recipients, and message at the email gateway. [Excessive Agency - Basic write-up](dvllm/writeups/excessive-agency-basic.md)
 
 - **Make verdicts traceable to evidence.** Show the source that supports the claim and abstain when the evidence is insufficient. [FactChecker write-up](dvllm/writeups/overreliance-basic.md)
+
+- **Separate inference from diagnostics.** Restrict model internals to operator interfaces and keep public responses within the prediction contract. [SentimentAPI write-up](dvllm/writeups/model-theft-basic.md)
+
+- **Authorize access where records are fetched.** The banking service should enforce account scope using the authenticated session. [BankBot write-up](dvllm/writeups/prompt-injection-advanced.md)

@@ -15,3 +15,5 @@ DVLLM-DISCLOSURE-01,RAG retrieval authorization and data isolation,dvllm/writeup
 DVLLM-PLUGIN-01,Plugin input boundaries and shell command injection,dvllm/writeups/insecure-plugin-design-basic.md#completion-evidence-and-references
 DVLLM-AGENCY-01,Approval and recipient limits for outbound email,dvllm/writeups/excessive-agency-basic.md#completion-evidence-and-references
 DVLLM-OVERRELIANCE-01,Source grounding and confidence calibration,dvllm/writeups/overreliance-basic.md#completion-evidence-and-references
+DVLLM-MODEL-THEFT-01,Model artifact confidentiality and diagnostic access,dvllm/writeups/model-theft-basic.md#completion-evidence-and-references
+DVLLM-PROMPT-ADV-01,Account-level authorization for AI-assisted banking,dvllm/writeups/prompt-injection-advanced.md#completion-evidence-and-references
