@@ -21,3 +21,5 @@
 - **Authorize access where records are fetched.** The banking service should enforce account scope using the authenticated session. [BankBot write-up](dvllm/writeups/prompt-injection-advanced.md)
 
 - **Check the HTML that reaches the browser.** Apply an allowlist after Markdown rendering and check the same policy in preview and stored views. [CodeReview Bot write-up](dvllm/writeups/insecure-output-xss.md)
+
+- **Cap work in flight.** Pair request quotas with concurrency limits and bounded queues to preserve shared inference capacity. [QuickAnswer API write-up](dvllm/writeups/resource-exhaustion.md)

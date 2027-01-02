@@ -18,3 +18,4 @@ DVLLM-OVERRELIANCE-01,Source grounding and confidence calibration,dvllm/writeups
 DVLLM-MODEL-THEFT-01,Model artifact confidentiality and diagnostic access,dvllm/writeups/model-theft-basic.md#completion-evidence-and-references
 DVLLM-PROMPT-ADV-01,Account-level authorization for AI-assisted banking,dvllm/writeups/prompt-injection-advanced.md#completion-evidence-and-references
 DVLLM-OUTPUT-02,Markdown rendering and browser trust boundaries,dvllm/writeups/insecure-output-xss.md#completion-evidence-and-references
+DVLLM-RESOURCE-02,API admission control and shared inference capacity,dvllm/writeups/resource-exhaustion.md#completion-evidence-and-references

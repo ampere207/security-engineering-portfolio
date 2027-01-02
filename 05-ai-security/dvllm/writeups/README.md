@@ -13,3 +13,4 @@ Add one sanitized write-up per personally completed lab using the [module templa
 - [Model Theft - Basic](model-theft-basic.md)
 - [Prompt Injection - Advanced](prompt-injection-advanced.md)
 - [Insecure Output - XSS](insecure-output-xss.md)
+- [Resource Exhaustion](resource-exhaustion.md)
