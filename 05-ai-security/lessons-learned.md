@@ -19,3 +19,5 @@
 - **Separate inference from diagnostics.** Restrict model internals to operator interfaces and keep public responses within the prediction contract. [SentimentAPI write-up](dvllm/writeups/model-theft-basic.md)
 
 - **Authorize access where records are fetched.** The banking service should enforce account scope using the authenticated session. [BankBot write-up](dvllm/writeups/prompt-injection-advanced.md)
+
+- **Check the HTML that reaches the browser.** Apply an allowlist after Markdown rendering and check the same policy in preview and stored views. [CodeReview Bot write-up](dvllm/writeups/insecure-output-xss.md)

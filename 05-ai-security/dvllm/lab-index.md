@@ -18,3 +18,4 @@ Once the signed-in catalog is available, transcribe exact metadata for selected 
 | [DVLLM-OVERRELIANCE-01 · Overreliance - Basic](writeups/overreliance-basic.md) | Completed, platform status supplied | Low |
 | [DVLLM-MODEL-THEFT-01 · Model Theft - Basic](writeups/model-theft-basic.md) | Completed, platform status supplied | Low |
 | [DVLLM-PROMPT-ADV-01 · Prompt Injection - Advanced](writeups/prompt-injection-advanced.md) | Completed, platform status supplied | Medium |
+| [DVLLM-OUTPUT-02 · Insecure Output - XSS](writeups/insecure-output-xss.md) | Completed, platform status supplied | Medium |
